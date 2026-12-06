@@ -1,0 +1,85 @@
+{"error":"querySrv ENOTFOUND _mongodb._tcp.cluster0.njozwzk.mongodb.net","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:48:50.459Z"}
+{"error":"Error","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:51:12.424Z"}
+{"error":"querySrv ENOTFOUND _mongodb._tcp.cluster0.njozwzk.mongodb.net","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:52:23.561Z"}
+{"error":"querySrv ENOTFOUND _mongodb._tcp.cluster0.njozwzk.mongodb.net","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:52:47.819Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T11:59:03.084Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T11:59:03.107Z"}
+{"durationMs":19.5,"level":"info","message":"Request completed","method":"GET","route":"/health","statusCode":200,"timestamp":"2026-12-06T11:59:10.889Z","userId":null}
+{"durationMs":3.18,"level":"warn","message":"Request rejected","method":"GET","route":"/favicon.ico","statusCode":404,"timestamp":"2026-12-06T11:59:11.704Z","userId":null}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:05:06.767Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:05:06.788Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:05:18.840Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:05:18.863Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:05:45.029Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:05:45.078Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:05:56.944Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:05:56.962Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:06:05.997Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:06:06.024Z"}
+{"durationMs":35.3,"level":"warn","message":"Request rejected","method":"GET","route":"/employees/search","statusCode":401,"timestamp":"2026-12-06T12:06:14.779Z","userId":null}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:07:30.275Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:07:30.289Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:07:51.677Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:07:51.699Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:07:58.314Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:07:58.333Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:08:20.968Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:08:21.002Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:08:30.877Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:08:30.897Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:08:39.317Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:08:39.342Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:31:47.953Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:31:47.975Z"}
+{"durationMs":921.46,"level":"info","message":"Request completed","method":"POST","route":"/signup","statusCode":201,"timestamp":"2026-12-06T12:36:28.880Z","userId":null}
+{"durationMs":867.17,"level":"info","message":"Request completed","method":"POST","route":"/login","statusCode":200,"timestamp":"2026-12-06T12:36:47.523Z","userId":null}
+{"durationMs":53.83,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":200,"timestamp":"2026-12-06T12:36:47.739Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":45.95,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:36:47.787Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":52.02,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:37:12.613Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":50.2,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:37:12.667Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":626.08,"level":"info","message":"Request completed","method":"POST","route":"/login","statusCode":200,"timestamp":"2026-12-06T12:39:05.108Z","userId":null}
+{"durationMs":75.9,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:39:05.273Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":91.59,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:39:05.366Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":128.64,"level":"info","message":"Request completed","method":"POST","route":"/employees","statusCode":201,"timestamp":"2026-12-06T12:39:57.762Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":50.99,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":200,"timestamp":"2026-12-06T12:39:57.992Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":63.02,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:39:58.057Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":75.95,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":200,"timestamp":"2026-12-06T12:40:01.368Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":50.36,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T12:40:01.421Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":48.09,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:40:07.402Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":62.08,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T12:40:07.468Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:45:47.425Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:45:47.444Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:45:54.032Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:45:54.065Z"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T12:46:29.871Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T12:46:29.880Z"}
+{"durationMs":1104.23,"level":"info","message":"Request completed","method":"POST","route":"/login","statusCode":200,"timestamp":"2026-12-06T13:05:32.446Z","userId":null}
+{"durationMs":92.18,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T13:05:32.657Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":52.68,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T13:05:32.716Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":53.41,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T13:05:51.108Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":53.15,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T13:05:51.166Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":47.61,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T13:06:03.816Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":47.93,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T13:06:03.868Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":46.89,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T13:06:17.662Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":41.29,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T13:06:17.704Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"level":"info","message":"MongoDB connection established","timestamp":"2026-12-06T14:34:57.136Z"}
+{"level":"info","message":"HTTP server started","port":5000,"timestamp":"2026-12-06T14:34:57.154Z"}
+{"durationMs":24.48,"level":"warn","message":"Request rejected","method":"GET","route":"/employees","statusCode":401,"timestamp":"2026-12-06T14:35:09.381Z","userId":null}
+{"durationMs":5.15,"level":"warn","message":"Request rejected","method":"GET","route":"/employees","statusCode":401,"timestamp":"2026-12-06T14:35:09.396Z","userId":null}
+{"durationMs":874.08,"level":"info","message":"Request completed","method":"POST","route":"/login","statusCode":200,"timestamp":"2026-12-06T14:35:22.528Z","userId":null}
+{"durationMs":92.31,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":200,"timestamp":"2026-12-06T14:35:22.753Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":80.76,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:35:22.839Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":846.66,"level":"warn","message":"Request rejected","method":"POST","route":"/login","statusCode":401,"timestamp":"2026-12-06T14:35:43.267Z","userId":null}
+{"durationMs":859.73,"level":"info","message":"Request completed","method":"POST","route":"/login","statusCode":200,"timestamp":"2026-12-06T14:35:45.677Z","userId":null}
+{"durationMs":44.79,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:35:45.827Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":49.09,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:35:45.879Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":46.56,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:35:57.479Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":51.68,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:35:57.535Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":45.25,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T14:36:02.419Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":45.69,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T14:36:02.466Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":43.86,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T14:36:07.128Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":50.85,"level":"info","message":"Request completed","method":"GET","route":"/employees/6b15579d32196ed05c4fdba0","statusCode":304,"timestamp":"2026-12-06T14:36:07.182Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":47.23,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:36:08.497Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":54.04,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:36:08.555Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":44.1,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:36:14.018Z","userId":"6b1556cc32196ed05c4fdb9f"}
+{"durationMs":52.81,"level":"info","message":"Request completed","method":"GET","route":"/employees","statusCode":304,"timestamp":"2026-12-06T14:36:14.076Z","userId":"6b1556cc32196ed05c4fdb9f"}

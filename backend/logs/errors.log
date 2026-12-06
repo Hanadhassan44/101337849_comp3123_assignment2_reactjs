@@ -1,0 +1,4 @@
+{"error":"querySrv ENOTFOUND _mongodb._tcp.cluster0.njozwzk.mongodb.net","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:48:50.459Z"}
+{"error":"Error","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:51:12.424Z"}
+{"error":"querySrv ENOTFOUND _mongodb._tcp.cluster0.njozwzk.mongodb.net","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:52:23.561Z"}
+{"error":"querySrv ENOTFOUND _mongodb._tcp.cluster0.njozwzk.mongodb.net","level":"error","message":"Application startup failed","timestamp":"2026-12-06T11:52:47.819Z"}
